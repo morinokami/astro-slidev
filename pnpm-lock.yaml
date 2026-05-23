@@ -37,8 +37,8 @@ catalogs:
       specifier: 7.0.0-dev.20260515.1
       version: 7.0.0-dev.20260515.1
     astro:
-      specifier: 6.3.3
-      version: 6.3.3
+      specifier: 6.3.7
+      version: 6.3.7
     knip:
       specifier: 6.14.1
       version: 6.14.1
@@ -113,7 +113,7 @@ importers:
         version: 7.0.0-dev.20260515.1
       astro:
         specifier: 'catalog:'
-        version: 6.3.3(@types/node@24.12.4)(jiti@2.7.0)(yaml@2.9.0)
+        version: 6.3.7(@types/node@24.12.4)(jiti@2.7.0)(yaml@2.9.0)
       vite:
         specifier: 8.0.13
         version: 8.0.13(@types/node@24.12.4)(esbuild@0.27.7)(jiti@2.7.0)(yaml@2.9.0)
@@ -134,7 +134,7 @@ importers:
         version: 0.25.0
       astro:
         specifier: 'catalog:'
-        version: 6.3.3(@types/node@25.6.0)(jiti@2.6.1)(yaml@2.8.3)
+        version: 6.3.7(@types/node@25.6.0)(jiti@2.6.1)(yaml@2.8.3)
       astro-slidev:
         specifier: workspace:*
         version: link:../packages/astro-slidev
@@ -2394,8 +2394,8 @@ packages:
     resolution: {integrity: sha512-cbdCP0PGOBq0ASG+sjnKIoYkWMKhhz+F/h9pRexUdX2Hd38+WOlBkRKlqkGOSm0YQpcFMQBJeK4WspUAkwsEdg==}
     engines: {node: '>=20.19.0'}
 
-  astro@6.3.3:
-    resolution: {integrity: sha512-wvLIZQYbBZt6U8gyflBW4SLBypaqdwLZUH93rT3oT53cmQ0bTGubvMAGjqBRoheOYzYcTJZtW6czztzbu4kQ5g==}
+  astro@6.3.7:
+    resolution: {integrity: sha512-zIeDRrI0qNgN1lcCjNqt6/IVCVej7VwSa326cO8uP9BOk1cg4QuffhLnOn2gCgWQr32/wxpSRFfXiLKHglu1Tw==}
     engines: {node: '>=22.12.0', npm: '>=9.6.5', pnpm: '>=7.1.0'}
     hasBin: true
 
@@ -7334,7 +7334,7 @@ snapshots:
       '@babel/parser': 7.29.3
       ast-kit: 2.2.0
 
-  astro@6.3.3(@types/node@24.12.4)(jiti@2.7.0)(yaml@2.9.0):
+  astro@6.3.7(@types/node@24.12.4)(jiti@2.7.0)(yaml@2.9.0):
     dependencies:
       '@astrojs/compiler': 4.0.0
       '@astrojs/internal-helpers': 0.9.1
@@ -7427,7 +7427,7 @@ snapshots:
       - uploadthing
       - yaml
 
-  astro@6.3.3(@types/node@25.6.0)(jiti@2.6.1)(yaml@2.8.3):
+  astro@6.3.7(@types/node@25.6.0)(jiti@2.6.1)(yaml@2.8.3):
     dependencies:
       '@astrojs/compiler': 4.0.0
       '@astrojs/internal-helpers': 0.9.1
